@@ -1,0 +1,10 @@
+*.apk
+*.conf
+*.bridge
+*.jks
+*.keystore
+*.pem
+*.key
+*.pcap*
+*.log
+access
