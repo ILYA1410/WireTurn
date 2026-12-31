@@ -1,3 +1,10 @@
+## Atlas VPN
+
+Экспериментальная сборка для Android ARM64. Включает AmneziaWG, локации, транспорты WireTurn и журнал VPN.
+
+- [Скачать APK в Releases](https://github.com/ILYA1410/WireTurn/releases/tag/atlas-v1.0-test)
+- [Инструкция и исходники интеграции](atlas/README.md)
+
 <p align="center">
   <img src="docs/ic_launcher.webp" width="192" alt="WireTurn Logo" />
 </p>
