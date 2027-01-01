@@ -2,7 +2,7 @@
 
 Экспериментальная сборка для Android ARM64. Включает AmneziaWG, локации, транспорты WireTurn и журнал VPN.
 
-- [Скачать APK в Releases](https://github.com/ILYA1410/WireTurn/releases/tag/atlas-v1.0-test)
+- [Скачать APK в Releases](https://github.com/ILYA1410/WireTurn/releases/tag/atlas-v1.1-test)
 - [Инструкция и исходники интеграции](atlas/README.md)
 
 # WireTurn — Android WebRTC & WebDAV Tunnel
@@ -123,6 +123,7 @@ git clone --recursive https://github.com/spkprsnts/WireTurn.git
 
 | Версия | Статус | Скачать |
 | --- | --- | --- |
+| [Atlas VPN 1.1](https://github.com/ILYA1410/WireTurn/releases/tag/atlas-v1.1-test) | Тестовая сборка для Android ARM64 | [Atlas-VPN-1.1.apk](https://github.com/ILYA1410/WireTurn/releases/download/atlas-v1.1-test/Atlas-VPN-1.1.apk) |
 | [Atlas VPN 1.0](https://github.com/ILYA1410/WireTurn/releases/tag/atlas-v1.0-test) | Тестовая сборка для Android ARM64 | [Atlas-VPN.apk](https://github.com/ILYA1410/WireTurn/releases/download/atlas-v1.0-test/Atlas-VPN.apk) |
 
 [Все релизы](https://github.com/ILYA1410/WireTurn/releases)
